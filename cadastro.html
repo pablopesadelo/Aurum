@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Lab - Cadastro</title>
+    <link rel="stylesheet" href="styles/cadastro.css">
+    <link rel="stylesheet" href="styles/global.css">
+</head>
+
+<main class="container-cadastro">
+    <!-- Lado superior -->
+    <aside class="painel-superior">
+        <img src="assets/img/icone-logo.svg" alt="Logotipo Aurum Lab" class="logo">
+        <p class="cadastro">Cadastro</p>
+        <p class="descricao">Crie uma nova conta de usuário para o Aurum Lab</p>
+    </aside>
+
+    <!-- meio -->
+
+    <section class="painel-meio">
+
+        <div class="superiores">
+            <div class="barra-nome">
+                <form class="nome">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="email" placeholder="Seu nome" required>
+            </div>
+            <div class="barra-senha">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" placeholder="Sua senha" required>
+                <span class="icone-olho">
+                    <img src="assets/icon/eye.svg" alt="">
+                </span>
+            </div>
+        </div>
+
+        <div class="inferiores">
+            <form class="form-login">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="email@email.com" required>
+                <label for="confirmar-senha">Confirmar senha:</label>
+
+                <input type="password" id="senha" placeholder="Confirme sua senha" required>
+                <span class="icone-olho">
+                    <img src="assets/icon/eye.svg" alt="">
+                </span>
+        </div>
+
+    </section>
+
+</main>
+</body>
+
+</html>
